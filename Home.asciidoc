@@ -2,8 +2,7 @@
 
 composer require riste/repository:dev-main
 
-+
-Caching models, example:
++Caching models, example:
 <?php
 class UserRepository extends AbstractRepository
 {
@@ -22,6 +21,4 @@ $userModel = User::find(1);
 $userRepo->addOrUpdate($userModel, 1); // where second parameter is TTL cache in hours
 
 // If i need to search trough cache i will call findMany method
-$userRepo->findMany(["name" => "Riste"]); // Will look through cache where column is name and value Riste in case insensitive and will return array items of eloquent models that matches name Riste.
-
-+
+$userRepo->findMany(["name" => "Riste"]); // Will look through cache where column is name and value Riste in case insensitive and will return array items of eloquent models that matches name Riste.+
