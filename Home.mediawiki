@@ -2,6 +2,7 @@
 
 composer require riste/repository:dev-main
 
+
 +Caching models, example:
 <?php
 class UserRepository extends AbstractRepository
