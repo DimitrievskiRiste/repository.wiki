@@ -1,9 +1,9 @@
 # Installation readme
 
-composer require riste/repository:dev-main
-
-
-+Caching models, example:
+<b>composer require riste/repository:dev-main</b>
+Caching models, example:
+<pre>
+<code>
 <?php
 class UserRepository extends AbstractRepository
 {
@@ -23,3 +23,6 @@ $userRepo->addOrUpdate($userModel, 1); // where second parameter is TTL cache in
 
 // If i need to search trough cache i will call findMany method
 $userRepo->findMany(["name" => "Riste"]); // Will look through cache where column is name and value Riste in case insensitive and will return array items of eloquent models that matches name Riste.+
+
+</code>
+</pre>
